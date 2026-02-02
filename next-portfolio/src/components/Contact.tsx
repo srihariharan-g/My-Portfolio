@@ -16,7 +16,7 @@ const Contact = () => {
                     <div className="col-md-8 mx-auto">
                         <div className="contact-info text-center bg-tech-dark p-5 rounded border-tech position-relative overflow-hidden">
                             {/* Background glow */}
-                            <div className="position-absolute top-50 start-50 translate-middle" style={{ width: '200px', height: '200px', background: 'radial-gradient(circle, rgba(0,243,255,0.1) 0%, transparent 70%)', filter: 'blur(40px)' }}></div>
+                            <div className="position-absolute top-50 start-50 translate-middle" style={{ width: '200px', height: '200px', background: 'radial-gradient(circle, rgba(0,243,255,0.1) 0%, transparent 70%)', filter: 'blur(40px)', pointerEvents: 'none' }}></div>
 
                             <p className="fs-5 mb-4 d-flex align-items-center justify-content-center gap-3">
                                 <span className="d-flex align-items-center justify-content-center bg-dark rounded-circle" style={{ width: '50px', height: '50px', border: '1px solid var(--primary)' }}>
