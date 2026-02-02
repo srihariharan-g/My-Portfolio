@@ -23,7 +23,7 @@ const Hero = () => {
                     <div className="col-lg-7 text-center text-lg-start mt-5 mt-lg-0">
                         <div className="d-inline-flex align-items-center px-3 py-1 mb-3 rounded-pill border border-tech bg-tech-dark">
                             <span className="badge rounded-circle me-2" style={{ width: '10px', height: '10px', backgroundColor: 'var(--status-online)', boxShadow: '0 0 10px var(--status-online)' }}></span>
-                            <small className="text-secondary font-monospace" style={{ fontSize: '0.8rem' }}>SYSTEM ONLINE // READY TO DEPLOY</small>
+                            <small className="text-neon-cyan font-monospace" style={{ fontSize: '0.8rem' }}>SYSTEM ONLINE // READY TO DEPLOY</small>
                         </div>
 
                         <h1 className="display-3 fw-bold mb-3 lh-1">
@@ -36,7 +36,7 @@ const Hero = () => {
                             <span className="ms-2">IoT Developer</span>
                         </h2>
 
-                        <p className="lead mb-4 text-secondary mb-5" style={{ maxWidth: '600px', fontSize: '1.2rem' }}>
+                        <p className="lead mb-4 text-neon-cyan mb-5" style={{ maxWidth: '600px', fontSize: '1.2rem', opacity: 0.9 }}>
                             Bridging the gap between hardware and software. I design intelligent systems that sense, process, and connect the physical world to the digital cloud.
                         </p>
 

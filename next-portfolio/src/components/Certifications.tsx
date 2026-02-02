@@ -16,12 +16,12 @@ const Certifications = () => {
                                     <div>
                                         <div className="mb-3 d-flex justify-content-between align-items-start">
                                             <i className="fas fa-certificate text-warning fa-lg"></i>
-                                            <span className="badge bg-transparent border border-secondary text-secondary rounded-pill font-monospace" style={{ fontSize: '0.8rem' }}>{cert.year}</span>
+                                            <span className="badge bg-transparent border text-neon-cyan rounded-pill font-monospace" style={{ fontSize: '0.8rem', borderColor: 'rgba(0, 243, 255, 0.3) !important' }}>{cert.year}</span>
                                         </div>
                                         <h5 className="h5 fw-bold text-light mb-2">{cert.title}</h5>
                                     </div>
                                     <p className="text-neon-cyan mb-0 font-monospace small mt-3">
-                                        <span className="text-secondary opacity-50">&gt; ISSUER: </span>
+                                        <span className="text-neon-cyan opacity-50">&gt; ISSUER: </span>
                                         {cert.issuer}
                                     </p>
                                 </div>

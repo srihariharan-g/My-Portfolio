@@ -35,16 +35,16 @@ const Contact = () => {
 
                             <div className="d-flex justify-content-center gap-4 mt-5">
                                 <a href={socialLinks.linkedin} target="_blank" rel="noopener noreferrer" className="text-light text-decoration-none d-flex flex-column align-items-center gap-2 group">
-                                    <span className="d-flex align-items-center justify-content-center bg-dark rounded-circle transition-all" style={{ width: '60px', height: '60px', border: '1px solid rgba(255,255,255,0.2)' }}>
-                                        <FontAwesomeIcon icon={faLinkedin} className="text-secondary group-hover:text-white" size="lg" />
+                                    <span className="d-flex align-items-center justify-content-center bg-dark rounded-circle transition-all" style={{ width: '60px', height: '60px', border: '1px solid rgba(0, 243, 255, 0.2)' }}>
+                                        <FontAwesomeIcon icon={faLinkedin} className="text-neon-cyan group-hover:text-white" size="lg" />
                                     </span>
-                                    <small className="text-secondary text-uppercase tracking-widest" style={{ fontSize: '0.7rem' }}>LinkedIn</small>
+                                    <small className="text-neon-cyan text-uppercase tracking-widest" style={{ fontSize: '0.7rem' }}>LinkedIn</small>
                                 </a>
                                 <a href={socialLinks.github} target="_blank" rel="noopener noreferrer" className="text-light text-decoration-none d-flex flex-column align-items-center gap-2 group">
-                                    <span className="d-flex align-items-center justify-content-center bg-dark rounded-circle transition-all" style={{ width: '60px', height: '60px', border: '1px solid rgba(255,255,255,0.2)' }}>
-                                        <FontAwesomeIcon icon={faGithub} className="text-secondary group-hover:text-white" size="lg" />
+                                    <span className="d-flex align-items-center justify-content-center bg-dark rounded-circle transition-all" style={{ width: '60px', height: '60px', border: '1px solid rgba(0, 243, 255, 0.2)' }}>
+                                        <FontAwesomeIcon icon={faGithub} className="text-neon-cyan group-hover:text-white" size="lg" />
                                     </span>
-                                    <small className="text-secondary text-uppercase tracking-widest" style={{ fontSize: '0.7rem' }}>GitHub</small>
+                                    <small className="text-neon-cyan text-uppercase tracking-widest" style={{ fontSize: '0.7rem' }}>GitHub</small>
                                 </a>
                             </div>
                         </div>

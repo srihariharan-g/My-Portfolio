@@ -24,7 +24,7 @@ const Achievements = () => {
                                         <div className="me-3 mt-1 text-neon-warning">
                                             <FontAwesomeIcon icon={faTrophy} className="text-warning" style={{ width: '20px', filter: 'drop-shadow(0 0 5px rgba(255, 215, 0, 0.5))' }} />
                                         </div>
-                                        <p className="mb-0 text-secondary lead" style={{ fontSize: '1.1rem' }}>
+                                        <p className="mb-0 text-neon-cyan lead" style={{ fontSize: '1.1rem', opacity: 0.9 }}>
                                             {achievement}
                                         </p>
                                     </div>

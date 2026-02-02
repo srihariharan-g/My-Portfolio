@@ -2,13 +2,13 @@ import React from 'react';
 
 const Footer = () => {
     return (
-        <footer className="py-4 bg-black text-center border-top border-secondary" style={{ borderColor: 'rgba(255,255,255,0.05) !important' }}>
+        <section id="contact" className="py-5 bg-black position-relative border-top border-tech text-center" style={{ borderColor: 'rgba(0, 243, 255, 0.2) !important' }}>
             <div className="container">
-                <p className="mb-0 text-secondary" style={{ fontSize: '0.9rem' }}>
+                <p className="mb-0 text-neon-cyan" style={{ fontSize: '0.9rem' }}>
                     &copy; {new Date().getFullYear()} Srihariharan G. <span className="text-neon-cyan">System Online.</span>
                 </p>
             </div>
-        </footer>
+        </section>
     );
 };
 
