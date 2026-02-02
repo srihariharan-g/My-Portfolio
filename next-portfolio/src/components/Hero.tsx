@@ -70,8 +70,12 @@ const Hero = () => {
                     </div>
 
                     {/* Right Tech Visuals */}
-                    <div className="col-lg-5 position-relative">
-                        <div className="position-relative mx-auto" style={{ width: '350px', height: '350px' }}>
+                    <div className="col-lg-5 position-relative mt-5 mt-lg-0 d-flex justify-content-center">
+                        {/* 
+                            Using scale() instead of width allow us to keep the complex layout 
+                            of orbiting icons perfectly proportional, just shrunk down.
+                        */}
+                        <div className="position-relative tech-profile-container scale-on-mobile" style={{ width: '350px', height: '350px' }}>
                             {/* Central Image with Circuit Border */}
                             <div className="position-absolute top-50 start-50 translate-middle" style={{ width: '280px', height: '280px', zIndex: 10 }}>
                                 <div className="w-100 h-100 rounded-circle overflow-hidden border-tech position-relative bg-dark p-1">
@@ -119,6 +123,16 @@ const Hero = () => {
                     box-shadow: 0 0 15px rgba(0, 243, 255, 0.3);
                     border-color: var(--primary) !important;
                     color: var(--primary) !important;
+                }
+                @media (max-width: 500px) {
+                    .scale-on-mobile {
+                        transform: scale(0.85); /* Shrink slightly on mobile */
+                    }
+                }
+                @media (max-width: 380px) {
+                     .scale-on-mobile {
+                        transform: scale(0.70); /* Shrink more on very small screens */
+                    }
                 }
             `}</style>
         </header>
